@@ -412,7 +412,7 @@ function createMainWindow() {
     minHeight: 640,
     title: "Mesari",
     icon: path.join(app.getAppPath(), "build", "icon.ico"),
-    backgroundColor: "#ffffff",
+    backgroundColor: "#f6f2ec", // mesma cor da tela de abertura: sem clarão branco ao abrir
     autoHideMenuBar: true,
     show: false,
     webPreferences: {

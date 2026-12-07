@@ -19,6 +19,7 @@ import { Toaster } from "@/components/ui/sonner";
 import { setPrintAppVersion } from "@/lib/printing/comandas";
 import { DesktopUpdateBanner } from "@/components/desktop-update-banner";
 import { PrintQueueBootstrap } from "@/components/print-queue-station";
+import { AppSplash } from "@/components/app-splash";
 
 function NotFoundComponent() {
   return (
@@ -139,6 +140,7 @@ function RootComponent() {
         <Outlet />
         <Toaster position="top-right" />
         <DesktopUpdateBanner />
+        <AppSplash />
       </SystemDialogProvider>
     </QueryClientProvider>
   );
